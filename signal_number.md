@@ -4,4 +4,3 @@
 4. (AES)Recv Key
 5. Get Clients
 6. (Server) Send Clients
-7. (RSA)Recv Public Key
